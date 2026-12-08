@@ -1,0 +1,91 @@
+$primary: #2f80ed;
+$primary-hover: #1c6ad6;
+$text: #1f2937;
+$muted: #6b7280;
+$border: #d1d5db;
+$radius: 8px;
+
+:host {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+  margin: 0 0 1.5rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: $text;
+}
+
+label {
+  margin-bottom: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: $text;
+}
+
+input {
+  margin-bottom: 1.2rem; // Abstand zwischen den Feldern
+  padding: 0.65rem 0.8rem;
+  font-size: 1rem;
+  color: $text;
+  border: 1px solid $border;
+  border-radius: $radius;
+  transition: border-color 0.15s, box-shadow 0.15s;
+
+  &::placeholder {
+    color: #9ca3af;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $primary;
+    box-shadow: 0 0 0 3px rgba($primary, 0.2);
+  }
+}
+
+// Hinweistext direkt unter einem Feld
+input + p {
+  margin: -0.9rem 0 1.2rem;
+}
+
+p {
+  font-size: 0.8rem;
+  color: $muted;
+}
+
+button {
+  align-self: flex-start;
+  margin-top: 0.4rem;
+  padding: 0.6rem 1.6rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background: $primary;
+  border: none;
+  border-radius: $radius;
+  cursor: pointer;
+  transition: background 0.15s;
+
+  &:hover {
+    background: $primary-hover;
+  }
+
+  &:disabled {
+    background: #9cc0f5;
+    cursor: not-allowed;
+  }
+}

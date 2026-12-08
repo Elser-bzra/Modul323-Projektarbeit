@@ -84,4 +84,10 @@ button {
     background: #9cc0f5;
     cursor: not-allowed;
   }
+ 
+}
+ .button-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; 
 }
